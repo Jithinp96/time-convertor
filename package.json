@@ -1,5 +1,5 @@
 {
-  "name": "@jithinp96/time-convertor",
+  "name": "@jithinp96/time-converter",
   "version": "1.0.0",
   "description": "Convert UTC dates into different timezones",
   "main": "./dist/index.js",
